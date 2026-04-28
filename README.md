@@ -1,2 +1,2 @@
-# CrossScript
+# OScript
 A small scripting language for every OS
